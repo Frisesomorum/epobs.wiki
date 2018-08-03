@@ -15,3 +15,7 @@ Download or clone the /epobs-django/ project folder into %path%
 `(venv) %path%/epobs-django> python manage.py migrate`
 
 `(venv) %path%/epobs-django> python manage.py runserver`
+
+To load test data
+
+`python manage.py loaddata test_data.json`
