@@ -8,6 +8,8 @@ Steps for setting up a fresh dev/testing environment:
 
 `(venv) %path%> pip install django-widget-tweaks`
 
+`(venv) %path%> pip install django-import-export`
+
 Download or clone the /epobs-django/ project folder into %path%
 
 `(venv) %path%> cd epobs-django`
