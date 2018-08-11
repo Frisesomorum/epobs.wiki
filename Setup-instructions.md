@@ -20,9 +20,13 @@ Download or clone the /epobs-django/ project folder into %path%
 
 `(venv) %path%/epobs-django> python manage.py runserver`
 
-To load test data
+Load released data
 
-`python manage.py loaddata test_data.json`
+`(venv) %path%/epobs-django> python manage.py loaddata release_data.json`
+
+Load test data
+
+`(venv) %path%/epobs-django> python manage.py loaddata test_data.json`
 
 Create a superuser
 
