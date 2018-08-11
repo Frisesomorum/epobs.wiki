@@ -23,3 +23,7 @@ Download or clone the /epobs-django/ project folder into %path%
 To load test data
 
 `python manage.py loaddata test_data.json`
+
+Create a superuser
+
+`python manage.py createsuperuser`
