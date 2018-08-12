@@ -5,16 +5,17 @@
 
  `web: gunicorn epobs.wsgi`
 
-* Added a requirement.txt file
-
-` pipenv install -r requirements.txt `
-
 * Added to the the top of setting.py
 
 `import django_heroku`
 
 * Added to the bottom of setting.py
+
 `django_heroku.settings(locals())`
+
+* Added a requirement.txt file
+
+` pipenv install -r requirements.txt `
 
 ## deployed with git
 
