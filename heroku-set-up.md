@@ -1,12 +1,13 @@
-## From https://devcenter.heroku.com/articles/django-app-configuration
+## Set up app config
+* source: From https://devcenter.heroku.com/articles/django-app-configuration
+
 * Added a Procfile
 
- `web: gunicorn myproject.wsgi`
+ `web: gunicorn epobs.wsgi`
 
 * Added a requirement.txt file
 
-`pipenv install gunicorn`
-`pipenv install django-heroku`
+` pipenv install -r requirements.txt `
 
 * Added to the the top of setting.py
 
@@ -15,5 +16,17 @@
 * Added to the bottom of setting.py
 `django_heroku.settings(locals())`
 
-To load data
+## deployed with git
+
+* source : https://devcenter.heroku.com/articles/git
+
+`git init`
+`git add .`
+`git commit -m "first commit`
+`heroku create`
+`git remote -v`
+`heroku git:remote -a THE_GIVEN_APP_NAME_forestsomthing`
+`git push heroku master`
+
+## load data
 `heroku run python manage.py loaddata data.json`
