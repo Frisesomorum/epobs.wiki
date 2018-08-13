@@ -1,5 +1,6 @@
 ## Set up app config
 * source: From https://devcenter.heroku.com/articles/django-app-configuration
+* Best source overall: https://devcenter.heroku.com/articles/getting-started-with-python
 
 * Added a Procfile
 
