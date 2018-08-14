@@ -35,3 +35,5 @@
     <td>Inactive, Accountant, Bookkeeper</td>
   <tr>
 </table>
+
+You can log in as admin and go to https://.../admin/ to create new users.
