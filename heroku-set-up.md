@@ -42,3 +42,16 @@
 
 ## load data
 `heroku run python manage.py loaddata data.json`
+
+
+# Pushing updates
+
+I tried hooking it up to github for automatic deploys, but it doesn't work because Heroku expects that the root of your Django app is the same as the root of the github repo. So here's what I did to push an update (the following taken from many Stack Overflow posts):
+
+`heroku git:remote -a afternoon-fortress-89719`
+
+`C:\Users\Tim\dev\gitWkCopy\epobs\master\epobs>git subtree split --prefix epobs-django master`
+
+3b5834fd470e8da57fc0118f10d367f8b66e6712
+
+`C:\Users\Tim\dev\gitWkCopy\epobs\master\epobs>git push heroku 3b5834fd470e8da57fc0118f10d367f8b66e6712:master --force`
