@@ -27,3 +27,8 @@ Load test data
 Run the server
 
 `(venv) %path%/epobs-django> python manage.py runserver`
+
+Beth's notes to run
+
+`virtualenv -p `which python3.7` venv`
+`source venv/bin/activate`
