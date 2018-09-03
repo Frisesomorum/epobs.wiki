@@ -15,7 +15,7 @@
     <td>staff</td>
     <td>epobssaves</td>
     <td>Staff (can access admin page)</td>
-    <td>None</td>
+    <td>Epobs</td>
   <tr>
   <tr>
     <td>acct</td>
