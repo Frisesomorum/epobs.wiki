@@ -9,7 +9,7 @@
     <td>admin</td>
     <td>epobssaves</td>
     <td>Administrator</td>
-    <td>None</td>
+    <td>(none)</td>
   <tr>
   <tr>
     <td>staff</td>
@@ -50,7 +50,7 @@
   <tr>
     <td>stake</td>
     <td>epobssaves</td>
-    <td>None</td>
+    <td>(none)</td>
     <td>Epobs, Adeshie</td>
   <tr>
 </table>
