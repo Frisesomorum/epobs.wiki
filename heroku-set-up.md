@@ -50,10 +50,14 @@ I tried hooking it up to github for automatic deploys, but it doesn't work becau
 
 `heroku git:remote -a afternoon-fortress-89719`
 
+`git subtree push -–prefix epobs-django heroku master`
+
+`heroku run python manage.py migrate`
+
+If the commit history gets messed up (i.e., we push something to heroku but not to github, and we want to overwrite it so heroku gets back in sync with github), use the --force flag:
+
 `C:\Users\Tim\dev\gitWkCopy\epobs\master\epobs>git subtree split --prefix epobs-django master`
 
 3b5834fd470e8da57fc0118f10d367f8b66e6712
 
 `C:\Users\Tim\dev\gitWkCopy\epobs\master\epobs>git push heroku 3b5834fd470e8da57fc0118f10d367f8b66e6712:master --force`
-
-For subsequent updates if you don't need the --force flag, a simple `git subtree push –prefix epobs-django heroku master` may work.
