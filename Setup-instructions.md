@@ -6,9 +6,9 @@ Steps for setting up a fresh dev/testing environment:
 
 Download or clone the /epobs-django/ project folder into %path%
 
-`(venv) %path%> pipenv install -r epobs-django/requirements.txt`
-
 `(venv) %path%> cd epobs-django`
+
+`(venv) %path%/epobs-django> pipenv install -r requirements.txt`
 
 `(venv) %path%/epobs-django> python manage.py migrate`
 
