@@ -14,13 +14,15 @@ Download or clone the /epobs-django/ project folder into %path%
 
 Load released data
 
-`(venv) %path%/epobs-django> python manage.py loaddata fixtures/release_data.json`
+`(venv) %path%/epobs-django> python manage.py loaddata fixtures/release/group.json`
 
-`(venv) %path%/epobs-django> python manage.py loaddata fixtures/release_group_data.json`
+`(venv) %path%/epobs-django> python manage.py loaddata fixtures/release/ledger_account.json`
+
+`(venv) %path%/epobs-django> python manage.py loaddata fixtures/release/department.json`
 
 Load test data
 
-`(venv) %path%/epobs-django> python manage.py loaddata fixtures/test_user_data.json`
+`(venv) %path%/epobs-django> python manage.py loaddata fixtures/test/user.json`
 
 Run the server
 
