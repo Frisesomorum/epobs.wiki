@@ -12,17 +12,9 @@ Download or clone the /epobs-django/ project folder into %path%
 
 `(venv) %path%/epobs-django> python manage.py migrate`
 
-Load released data
+Load data
 
-`(venv) %path%/epobs-django> python manage.py loaddata fixtures/release/group.json`
-
-`(venv) %path%/epobs-django> python manage.py loaddata fixtures/release/ledger_account.json`
-
-`(venv) %path%/epobs-django> python manage.py loaddata fixtures/release/department.json`
-
-Load test data
-
-`(venv) %path%/epobs-django> python manage.py loaddata fixtures/test/user.json`
+`(venv) %path%/epobs-django> python load_all_fixtures.py`
 
 Run the server
 
